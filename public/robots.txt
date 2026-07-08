@@ -1,0 +1,16 @@
+# robots.txt for Shri Hari Lodge
+# https://shriharilodge.com
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://shriharilodge.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Disallow common non-indexable paths
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
