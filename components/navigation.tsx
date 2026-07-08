@@ -75,11 +75,11 @@ export default function Navigation() {
           {/* Desktop CTA */}
           <div className="hidden lg:flex items-center gap-4">
             <a
-              href="tel:+919999144744"
+              href="tel:+919140504671"
               className="flex items-center gap-2 text-gray-400 hover:text-gold-400 transition-colors"
             >
               <Phone className="w-4 h-4" />
-              <span className="text-sm">+91 9999144744</span>
+              <span className="text-sm">+91 9140504671</span>
             </a>
             <Link
               href="#contact"
@@ -163,11 +163,11 @@ export default function Navigation() {
 
                 <div className="p-6 border-t border-white/10 space-y-4">
                   <a
-                    href="tel:+919999144744"
+                    href="tel:+919140504671"
                     className="flex items-center gap-3 text-gray-400 hover:text-gold-400 transition-colors"
                   >
                     <Phone className="w-5 h-5" />
-                    <span>+91 9999144744</span>
+                    <span>+91 9140504671</span>
                   </a>
                   <a
                     href="https://www.google.com/maps?q=26.804465346292492,82.20519841335108"

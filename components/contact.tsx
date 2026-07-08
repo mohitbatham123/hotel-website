@@ -84,7 +84,7 @@ export default function Contact() {
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                         className="w-full bg-luxury-darker/50 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-gold-500/50 transition-colors"
-                        placeholder="John Doe"
+                        placeholder=" "
                       />
                     </div>
                     <div>
@@ -95,7 +95,7 @@ export default function Contact() {
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                         className="w-full bg-luxury-darker/50 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-gold-500/50 transition-colors"
-                        placeholder="+91 98765 43210"
+                        placeholder=" "
                       />
                     </div>
                   </div>
@@ -107,7 +107,7 @@ export default function Contact() {
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       className="w-full bg-luxury-darker/50 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-gold-500/50 transition-colors"
-                      placeholder="your@email.com"
+                      placeholder=" "
                     />
                   </div>
 
@@ -119,7 +119,7 @@ export default function Contact() {
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                       className="w-full bg-luxury-darker/50 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-gold-500/50 transition-colors resize-none"
-                      placeholder="Tell us about your travel dates and requirements..."
+                      placeholder=" "
                     />
                   </div>
 
@@ -147,14 +147,14 @@ export default function Contact() {
             {/* Quick Contact Buttons */}
             <div className="grid grid-cols-2 gap-4 mt-6">
               <a
-                href="tel:+919999144744"
+                href="tel:+919140504671"
                 className="btn-outline-gold flex items-center justify-center gap-2"
               >
                 <Phone className="w-5 h-5" />
                 Call Now
               </a>
               <a
-                href="https://wa.me/919999144744s"
+                href="https://wa.me/919140504671"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-gold flex items-center justify-center gap-2"
@@ -197,10 +197,10 @@ export default function Contact() {
                   <div>
                     <p className="text-white font-medium mb-1">Phone</p>
                     <a
-                      href="tel:+919999144744"
+                      href="tel:+919140504671"
                       className="text-gold-400 hover:text-gold-300 transition-colors"
                     >
-                      +91 9999144744
+                      +91 9140504671
                     </a>
                   </div>
                 </div>

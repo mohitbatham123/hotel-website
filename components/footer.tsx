@@ -114,10 +114,10 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <Phone className="w-4 h-4 text-gold-400 mt-0.5 flex-shrink-0" />
                 <a
-                  href="tel:+919999144744"
+                  href="tel:+919140504671"
                   className="text-gray-400 hover:text-gold-400 transition-colors text-sm"
                 >
-                  +91 9999144744
+                  +91 9140504671
                 </a>
               </li>
               <li className="flex items-start gap-3">
@@ -155,7 +155,7 @@ export default function Footer() {
                 Book Now
               </a>
               <a
-                href="https://wa.me/919999144744"
+                href="https://wa.me/919140504671"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-outline-gold w-full text-center block text-sm !py-3"
